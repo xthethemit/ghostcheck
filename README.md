@@ -38,11 +38,16 @@ own public pages.
 
 ## Status
 
-Day 1 (14 December 2026): repository created during the build period.
-The Nexus promo activation email had not yet arrived at first commit, so
-no Nexus usage is claimed yet; the application code will be built with
-Fireworks Nexus (open-weight only) once access opens, and usage proof
-will be recorded in `docs/` as redacted dashboard screenshots.
+Day 2 (15 December 2026): working core shipped — `src/ghostcheck.py`
+(stdlib-only web app + CLI) checks MX, security.txt, reporting contact,
+written safe harbor/scope, reward markers and pay-to-submit gates, and
+returns a dated, sourced ELIGIBLE / CONDITIONALLY ELIGIBLE / GHOST verdict.
+Verified live against a real program page and by `tests/` (3 tests).
+Nexus Pass (7 days Nexus Pro) arrived 15 Dec; redeem + Nexus-built
+iterations and redacted usage proof follow in `docs/`.
+
+Run it: `python3 src/ghostcheck.py` then open http://localhost:8787
+or `python3 src/ghostcheck.py --check https://example.com/bounty`
 
 ## Disclosure
 
